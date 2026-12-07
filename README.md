@@ -12,13 +12,7 @@
 
 Junior Software Engineer working mostly with **.NET (C#)**, **Angular** and **PostgreSQL**. I like building secure, reliable backends and REST APIs, and lately I've been exploring LLM integrations.
 
-<img src="assets/title-stack.svg" width="100%" alt="Tech Stack" />
-
-<p>
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,ts,js,py&theme=dark" alt="Languages" /><br />
-  <img src="https://skillicons.dev/icons?i=angular,react,flask,sklearn&theme=dark" alt="Frameworks" /><br />
-  <img src="https://skillicons.dev/icons?i=postgres,redis,docker,azure,git,linux&theme=dark" alt="Tools" />
-</p>
+<img src="assets/stack.svg" width="100%" alt="C#, .NET, TypeScript, JavaScript, Python, Angular, React, Flask, scikit-learn, PostgreSQL, Redis, Docker, Azure, Git, Linux" />
 
 Also: ASP.NET Core, Entity Framework Core, SignalR, JWT, REST APIs, xUnit, Testcontainers, RAG, MCP
 
