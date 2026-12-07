@@ -20,7 +20,7 @@ Also: ASP.NET Core, Entity Framework Core, SignalR, JWT, REST APIs, xUnit, Testc
 
 | Project | What it does | Stack |
 |---|---|---|
-| **Call-Recording Processing Pipeline** <br><sub>case study, private</sub> | Multi-tenant pipeline that transcribes Turkish sales calls, masks personal data, extracts intents with an LLM and books them in a CRM. Crash-safe PostgreSQL job queue, Row-Level Security for tenant isolation, 88 tests on real PostgreSQL via Testcontainers. | .NET 10, PostgreSQL, Docker |
+| [**PleaOS**](https://pleaos.vercel.app) | Windows XP-inspired desktop OS that runs on in-game computers: login screen, draggable windows, taskbar, start menu and tray notifications. Work in progress. | React, TypeScript, Unity, C# |
 | [**Phishing Website Detection Tool**](https://github.com/pleawind/phishing-website-detection-tool) <br><sub>graduation project</sub> | Chromium extension that warns users in real time. Random Forest trained on 235K URLs (99.9% F1), combined with heuristics, WHOIS domain age and the live USOM blocklist. | Python, Scikit-learn, Flask, JS |
 | [**Brain Tumor Detector**](https://github.com/pleawind/brain-tumor-detector) | CNN that classifies brain MRI slices into glioma, meningioma, pituitary tumor or no tumor. A learning project, not a medical device. | Python, TensorFlow, OpenCV |
 | [**Barcode Watt Scanner**](https://gitlab.com/pleawind/barcode-watt-scanner) | Windows Forms tool for a solar panel test line: matches flasher power (Watt) logs with barcode scans and writes a daily Excel report automatically. | C#, .NET Framework |
