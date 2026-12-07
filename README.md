@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://ataernn.com"><img src="assets/desktop.svg" width="100%" alt="Ata Eren · Junior Software Engineer · .NET (C#), Angular, PostgreSQL" /></a>
+  <a href="https://pleaos.vercel.app"><img src="assets/desktop.svg" width="100%" alt="Ata Eren · Junior Software Engineer · .NET (C#), Angular, PostgreSQL" /></a>
 </p>
 
 <p align="center">
