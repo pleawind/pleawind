@@ -10,12 +10,7 @@
 
 <img src="assets/title-about.svg" width="100%" alt="About Me" />
 
-I'm a Junior Software Engineer from Istanbul with a B.Sc. in Software Engineering (Toros University, 2026, English-medium). I mostly build backends with **.NET (C#)** and **PostgreSQL**, with **Angular** on the front end.
-
-- 🏦 Interned at **VakıfBank** as an Application Developer, building a customer management system with JWT auth, audit logging, maker-checker approvals and an LLM-powered (MCP + RAG) query assistant
-- ⚡ Interned at **Kıvanç Enerji** (R&D), automating solar panel testing with a C# desktop app talking to barcode and RFID readers
-- 📚 Currently taking CCNA training at Platon Bilişim Akademi
-- 🔎 Open to **junior .NET / full-stack** roles
+Junior Software Engineer working mostly with **.NET (C#)**, **Angular** and **PostgreSQL**. I like building secure, reliable backends and REST APIs, and lately I've been exploring LLM integrations.
 
 <img src="assets/title-stack.svg" width="100%" alt="Tech Stack" />
 
