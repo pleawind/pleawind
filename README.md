@@ -20,7 +20,7 @@ Also: ASP.NET Core, Entity Framework Core, SignalR, JWT, REST APIs, xUnit, Testc
 
 | Project | What it does | Stack |
 |---|---|---|
-| [**PleaOS**](https://pleaos.vercel.app) | Windows XP-inspired desktop OS that runs on in-game computers: login screen, draggable windows, taskbar, start menu and tray notifications. Work in progress. | React, TypeScript, Unity, C# |
+| [**PleaOS**](https://pleaos.vercel.app) | Windows XP-inspired desktop OS that runs on in-game computers: login screen, draggable windows, taskbar, start menu and tray notifications. Work in progress. | Angular, TypeScript |
 | [**Phishing Website Detection Tool**](https://github.com/pleawind/phishing-website-detection-tool) <br><sub>graduation project</sub> | Chromium extension that warns users in real time. Random Forest trained on 235K URLs (99.9% F1), combined with heuristics, WHOIS domain age and the live USOM blocklist. | Python, Scikit-learn, Flask, JS |
 | [**Brain Tumor Detector**](https://github.com/pleawind/brain-tumor-detector) | CNN that classifies brain MRI slices into glioma, meningioma, pituitary tumor or no tumor. A learning project, not a medical device. | Python, TensorFlow, OpenCV |
 | [**Tetris**](https://github.com/pleawind/Tetris) | Desktop Tetris-style game with a hold mechanic and a 7-bag randomizer. | C#, WPF |
